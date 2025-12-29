@@ -1,0 +1,9 @@
+Archimedes was one of the finest mathematicians of antiquity. He derived the formula for the 
+volume of a sphere, and found an accurate value for pi. But it is the story of King Hieron II of 
+Syracuse and the gold crown for which he is most famous. 
+The king had commissioned the crafting of a crown as a tribute to the gods. He gave a carefully 
+weighed amount of gold to a smith, who produced a beautiful crown within due course. The king 
+became suspicious, however, that the craftsman had not used all of the gold he had been given in 
+the crown. It was a common trick to alloy gold with cheaper silver, but the King knew no way of 
+proving that the craftsman had been dishonest. He called upon his close friend Archimedes to 
+solve the problem. 
